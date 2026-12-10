@@ -1,0 +1,12 @@
+{
+  "name": "Mis Finanzas",
+  "short_name": "Finanzas",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#F1F4F1",
+  "theme_color": "#13322F",
+  "icons": [
+    { "src": "icono.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icono.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
